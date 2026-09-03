@@ -1,42 +1,53 @@
-# Hi, I'm Ardi Riyadi
+# Ardi Riyadi
 
-AI Engineer and Full-Stack Developer focused on practical AI systems, automation, dashboards, ML APIs, and MLOps.
+Backend AI Engineer Intern at FlyRank AI. I build practical systems around APIs, document intelligence, workflow automation, and observable machine learning.
 
-I build tools that turn manual workflows and datasets into usable products:
+I care about the whole path from an unclear operational problem to a documented service that another person can run, inspect, and improve.
 
-- AI workflow automation for UMKM and operations teams
-- AI document extraction and human validation dashboards
-- Machine learning APIs with FastAPI
-- Data dashboards and prediction tools
-- MLOps workflows with MLflow, GitHub Actions, Prometheus, and Grafana
-- Local LLM and AI integration prototypes
+## Selected work
 
-## Featured Work
+### Internship Progress Copilot API
 
-- **PharmaCheck AI** - AI-assisted pharmaceutical label extraction prototype.
-- **EcoVision** - AI-powered UMKM purchasing power prediction API and dashboard.
-- **Heart Disease MLOps** - End-to-end ML pipeline with preprocessing, MLflow, CI/CD, FastAPI, Prometheus, and Grafana.
-- **TokoVision** - AI financial assistant concept for Indonesian UMKM.
-- **Besselipan AI** - WhatsApp bot concept for coffee shop operations.
+A FlyRank Backend AI Engineering capstone for organizing assignment evidence, planning next actions, and generating reviewer-ready PDF reports.
 
-## Tech Stack
+- Node.js and Express API with SQLite persistence
+- JWT authentication and protected task workflows
+- OpenAI-compatible planning with schema validation, caching, quotas, and cost logs
+- Retryable background jobs, Swagger documentation, Docker, and tests
 
-Python, JavaScript, Node.js, Express, FastAPI, Streamlit, Docker, Docker Compose, GitHub Actions, MLflow, Prometheus, Grafana, Pandas, NumPy, scikit-learn, Chart.js, Azure AI Document Intelligence, Gemini API, and Ollama.
+[Repository](https://github.com/ardiradi/flyrank-10x-solution)
 
-## Open For Freelance
+### PharmaCheck AI
 
-I am available for:
+A document extraction prototype for pharmaceutical labels. It uses Azure AI Document Intelligence to surface material names, batch numbers, expiry dates, additional key-value fields, and raw OCR text for human review.
 
-- AI automation prototypes
-- Chatbot and AI assistant workflows
-- Document AI/OCR dashboards
-- ML API and dashboard MVPs
-- MLOps monitoring setup
-- Local LLM/private AI setup
+[Live demo](https://ard11-pharmacheck-ai.hf.space/) | [Repository](https://github.com/ardiradi/PharmaCheck-AI-Core)
 
-## Links
+### EcoVision
 
-- LinkedIn: https://www.linkedin.com/in/ardi-riyadi-785882364
-- GitHub: https://github.com/ardiradi
-- Published ML article: https://doi.org/10.71282/jurmie.v2i12.1452
+An educational FastAPI and dashboard prototype that predicts a purchasing-power score from two synthetic macroeconomic inputs. The repository documents the assumptions and limits instead of presenting the model as real economic evidence.
+
+[Live dashboard](https://prediksi-ai-ecovision-datathon.netlify.app/) | [Repository](https://github.com/ardiradi/AI-Impact-Datathon-2026)
+
+### Heart Disease MLOps
+
+An end-to-end learning pipeline spanning data preparation, experiment tracking, model training, CI/CD, FastAPI inference, Prometheus metrics, Grafana dashboards, and alert rules.
+
+[Monitoring repository](https://github.com/ardiradi/Monitoring-Logging-SML)
+
+## Working stack
+
+`Python` `JavaScript` `Node.js` `Express` `FastAPI` `Streamlit` `SQLite` `Docker` `GitHub Actions` `MLflow` `Prometheus` `Grafana` `scikit-learn` `Azure AI Document Intelligence` `LLM APIs`
+
+## Current focus
+
+- Completing the FlyRank Backend AI Engineering internship track
+- Improving API reliability, evaluation, and observability
+- Building AI tools around real Indonesian operational workflows
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/ardi-riyadi-785882364)
+- [Email](mailto:ardiriadi72@gmail.com)
+- [Published research](https://doi.org/10.71282/jurmie.v2i12.1452)
 
