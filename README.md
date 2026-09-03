@@ -4,6 +4,8 @@ Backend AI Engineer Intern at FlyRank AI. I build practical systems around APIs,
 
 I care about the whole path from an unclear operational problem to a documented service that another person can run, inspect, and improve.
 
+[Portfolio](https://ardiradi.github.io/) | [LinkedIn](https://www.linkedin.com/in/ardi-riyadi-785882364) | [Email](mailto:ardiriadi72@gmail.com)
+
 ## Selected work
 
 ### Internship Progress Copilot API
@@ -48,6 +50,6 @@ An end-to-end learning pipeline spanning data preparation, experiment tracking, 
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/ardi-riyadi-785882364)
+- [Portfolio](https://ardiradi.github.io/)
 - [Email](mailto:ardiriadi72@gmail.com)
 - [Published research](https://doi.org/10.71282/jurmie.v2i12.1452)
-
